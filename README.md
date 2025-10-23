@@ -54,4 +54,11 @@ Sistema de monitoreo y análisis en tiempo real que permite:
 ## 🏗️ Arquitectura del Sistema
 
 
-<img src="Untitled diagram-2025-10-23-202227.png" alt="Diagrama" width="200"/>
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/0f904caf-741d-4f2d-8219-8d681a4ae017" />
+
+
+---
+### **Video de ejecución**
+
+
+https://www.loom.com/share/bd3c8bdbeff84677874378b2eaa8543d?sid=4c1df1c0-d2e8-46f3-9680-b65e58f7ae32
